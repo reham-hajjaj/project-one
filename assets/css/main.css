@@ -1,0 +1,97 @@
+.hero {
+    background-image: url(./../img/hotel1.jpg);
+    background-size: cover;
+    background-position: center;
+
+
+
+
+}
+
+.hero h2 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 40px;
+}
+
+.navbar {
+    top:0;
+    position: sticky;
+
+}
+
+.Portfolio .img {
+    width: 100px;
+
+}
+
+.services-tag {
+    font-size: 30px;
+    line-height: 1em;
+    font-family: Gilda Display;
+    font-weight: normal;
+    box-sizing: border-box;
+
+}
+
+.services-tag .img {
+    margin-bottom: 18px;
+    width: 300px;
+    aspect-ratio: auto 300 / 300;
+    overflow-clip-margin: content-box;
+    overflow: clip;
+}
+
+.services{
+    background-image: url(./../img/transleat.jpeg);
+     background-size: cover;
+}
+.heros . card {
+    text-align: center;
+align-content: center;
+    z-index: 1;
+}
+.HOTEL FACILITIES .img{
+    height: auto;
+    max-width: 100%
+    border: none;
+
+    box-shadow: none;
+}
+.icons .img{
+        height: auto;
+        max-width: 100%;
+    box-shadow: none;
+    border-width: initial;
+    border-style: none;
+    border-color: initial;
+    border-image: initial;
+    border-radius: 0px;
+
+}
+.petcher .p{
+    font-size: 30px;
+}
+.petcher{
+    background-image: url(./../img/bgroom.jpeg);
+    background-size: cover;
+
+}
+.petcher .imag{
+    vertical-align: middle;
+    display: inline-block;
+width: 100%;
+text-align: left;
+font-weight: 300;
+height: outo;
+    
+}
+
+.HOTEL NEWS & EVENT. img{
+    width: 100%
+
+}
+.plan{
+    background-image: url(./../img/blog-7.jpeg);
+    background-size: cover;
+
+}

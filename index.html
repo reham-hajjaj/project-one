@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="./assets/css/main.css" </head>
+    <link rel="stylesheet" href="./assets/css/main.css">
+
+<body>
+    <div class="navbar">
+        <ul class="nav">
+            <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#"><svg width="20" height="20"
+                        xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 448 512"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+                        <path
+                            d="M128 0c17.7 0 32 14.3 32 32l0 32 128 0 0-32c0-17.7 14.3-32 32-32s32 14.3 32 32l0 32 32 0c35.3 0 64 28.7 64 64l0 288c0 35.3-28.7 64-64 64L64 480c-35.3 0-64-28.7-64-64L0 128C0 92.7 28.7 64 64 64l32 0 0-32c0-17.7 14.3-32 32-32zM64 240l0 32c0 8.8 7.2 16 16 16l32 0c8.8 0 16-7.2 16-16l0-32c0-8.8-7.2-16-16-16l-32 0c-8.8 0-16 7.2-16 16zm128 0l0 32c0 8.8 7.2 16 16 16l32 0c8.8 0 16-7.2 16-16l0-32c0-8.8-7.2-16-16-16l-32 0c-8.8 0-16 7.2-16 16zm144-16c-8.8 0-16 7.2-16 16l0 32c0 8.8 7.2 16 16 16l32 0c8.8 0 16-7.2 16-16l0-32c0-8.8-7.2-16-16-16l-32 0zM64 368l0 32c0 8.8 7.2 16 16 16l32 0c8.8 0 16-7.2 16-16l0-32c0-8.8-7.2-16-16-16l-32 0c-8.8 0-16 7.2-16 16zm144-16c-8.8 0-16 7.2-16 16l0 32c0 8.8 7.2 16 16 16l32 0c8.8 0 16-7.2 16-16l0-32c0-8.8-7.2-16-16-16l-32 0zm112 16l0 32c0 8.8 7.2 16 16 16l32 0c8.8 0 16-7.2 16-16l0-32c0-8.8-7.2-16-16-16l-32 0c-8.8 0-16 7.2-16 16z" />
+                    </svg>Payment Options</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#"><svg width="20" height="20" xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 448 512"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+                        <path
+                            d="M384 32c35.3 0 64 28.7 64 64l0 320c0 35.3-28.7 64-64 64L64 480c-35.3 0-64-28.7-64-64L0 96C0 60.7 28.7 32 64 32l320 0zM342 145.7c-10.7-7.8-25.7-5.4-33.5 5.3L189.1 315.2 137 263.1c-9.4-9.4-24.6-9.4-33.9 0s-9.4 24.6 0 33.9l72 72c5 5 11.9 7.5 18.8 7s13.4-4.1 17.5-9.8L347.3 179.2c7.8-10.7 5.4-25.7-5.3-33.5z" />
+                    </svg>Terms Conditions </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#"> US </a>
+
+            </li>
+            <li class="nav-item">
+                <a class="nav-link disabled" aria-disabled="true" IT></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link disabled" aria-disabled="true">ES</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link disabled" aria-disabled="true">My Bookings</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link disabled" aria-disabled="true"><svg width="20"
+                        height="20"="http://www.w3.org/2000/svg"
+                        viewBox="0 0 512 512"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+                        <path
+                            d="M48 64c-26.5 0-48 21.5-48 48 0 15.1 7.1 29.3 19.2 38.4l208 156c17.1 12.8 40.5 12.8 57.6 0l208-156c12.1-9.1 19.2-23.3 19.2-38.4 0-26.5-21.5-48-48-48L48 64zM0 196L0 384c0 35.3 28.7 64 64 64l384 0c35.3 0 64-28.7 64-64l0-188-198.4 148.8c-34.1 25.6-81.1 25.6-115.2 0L0 196z" />
+                    </svg></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link disabled" aria-disabled="true">Add Your Review</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link disabled" aria-disabled="true"><svg width="20" height="20"
+                        xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 448 512"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+                        <path
+                            d="M224 248a120 120 0 1 0 0-240 120 120 0 1 0 0 240zm-29.7 56C95.8 304 16 383.8 16 482.3 16 498.7 29.3 512 45.7 512l356.6 0c16.4 0 29.7-13.3 29.7-29.7 0-98.5-79.8-178.3-178.3-178.3l-59.4 0z" />
+                    </svg>
+                    LOG IN</a>
+            </li>
+        </ul>
+
+    </div>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-darkposition-fixed w-100 ">
+
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">HOTAL BOOKING</a>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">HOME</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">rooms</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">shop</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Pages</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" </div>News</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" </div>contact</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link disabled" aria-disabled="true">BOOK NOW</a>
+                    </li>
+
+                </ul>
+
+            </div>
+        </div>
+    </nav>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark position-fixed w-100">
+
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">HOTEEL BOOKING</a>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Hom</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" <button class="btn btn-primary" type="button"
+                            data-bs-toggle="offcanvas" data-bs-target="#staticBackdrop" aria-controls="staticBackdrop">
+
+                            </button>rooms</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">shop</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">bags</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" </div>News</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" <button type="button" class="btn-close" data-bs-dismiss="modal"
+                            aria-label="Close"></button>contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" <button type="button" class="btn-close" data-bs-dismiss="modal"
+                            aria-label="Close"></button>BOOK NOW</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link disabled" aria-disabled="true">CONTACT</a>
+                    </li>
+
+                </ul>
+
+            </div>
+        </div>
+    </nav>
+    <main>
+        <section class="hero vh-100 text-white p-5  d-flex align-items-center text-center py-5 ">
+            <div class="container">
+                <h3>LUXURY HOTEL & BEST RESORT</h3>
+                <h2 class="fw-bold">ENJOY A LUUXURY </h2>
+                <h2>EXPERIENCE</h2>
+                <h3>ROOM-SUITES</h3>
+        </section>
+        <section class="HOTEL BAYVIEW gap-4">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-6">left
+                        <img src="./assets/img/hotel2.jpeg" />
+                        <img src="./assets/img/blog-8.jpg " />
+                    </div>
+                    <div class="col-md-6">right
+                        <h1>Relax in our</h1>
+                        <h1>Hotel Resort</h1>
+                        <p>Quisque eu euismod arcu. Morbi et dapibus diam, sed interdum velit. Proin tempor nunc vel
+                            nisl condimentum, nec tempor risus.</p>
+                        <p>Quisque eu euismod arcu. Morbi et dapibus diam, sed interdum velit. Proin tempor nunc vel
+                            nisl condimentum, nec tempor risus.</p>
+                        <p>Curabitur a fringilla eros. Pellentesque eu interdum nulla. Pellentesque porttitor dui nec
+                            leo condimentum, et euismod mi mollis.</p>
+                        <p>Curabitur a fringilla eros. Pellentesque eu interdum nulla. Pellentesque porttitor dui nec
+                            leo condimentum, et euismod mi mollis</p>
+                        <img src="./assets/img/manger.png" />
+                        <img src="./assets/img/line.png" />
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="Portfolio py-5 text-center " <div class="container-fluid">
+
+            <pLorem ipsum dolor sit amet, consectetur adipisicing elit.></pLorem>
+
+            <div class="tab-content" id="nav-tabContent">
+                <div class="tab-pane fade show active" id="nav-All" role="tabpanel" aria-labelledby="nav-All-tab"
+                    tabindex="0">...</div>
+                <div class="container-fluid">
+                    <div class="row g-3">
+                        <div class="col-md-4">
+                            <div class="item">
+                                <img src="./assets/img/FAMILY ROOM.jpeg">
+                                <div class="form d-flex p-5 mb-lg-0ms-auto ">
+                                    <h2>DOUBLE Room</h2>
+                                    <img src="./assets/img/icon15.png" />
+                                    <h3> 2 GUESTS</h3>
+                                    <img src="./assets/img/icon45.png" />
+                                    <span>23FT</span>
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="col-md-4">
+                            <div class="item">
+
+                                <img src="./assets/img/FAMILY ROOM.jpeg">
+                                <div class="form d-flex p-5 mb-lg-0ms-auto ">
+                                    <h2>Family room</h2>
+                                    <img src="./assets/img/icon15.png" />
+                                    <h3> 3 GUESTS</h3>
+                                    <img src="./assets/img/icon45.png" />
+                                    <span>30FT</span>
+                                </div>
+                            </div>
+
+
+                        </div>
+                        <div class="col-md-4 ">
+                            <div class="item">
+                                <img src="./assets/img/ROOM4.jpeg">
+                                <div class="form d-flex p-5 mb-lg-0ms-auto ">
+                                    <h2>LUXURY room</h2>
+                                    <img src="./assets/img/icon15.png" />
+                                    <h3> 2 GUESTS</h3>
+                                    <img src="./assets/img/icon45.png" />
+                                    <span>50FT</span>
+                                </div>
+
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="item">
+                                <img src="./assets/img/room3.jpeg">
+                                <div class="form d-flex p-5 mb-lg-0ms-auto ">
+                                    <h2>Apartment</h2>
+                                    <img src="./assets/img/icon15.png" />
+                                    <h3> 5 GUESTS</h3>
+                                    <img src="./assets/img/icon45.png" />
+                                    <span>70FT</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="item">
+                                <img src="./assets/img/room2.jpeg">
+                                <div class="form d-flex p-5 mb-lg-0ms-auto ">
+                                    <h2>Room with Viwe</h2>
+                                    <img src="./assets/img/icon15.png" />
+                                    <h3> 4 GUESTS</h3>
+                                    <img src="./assets/img/icon45.png" />
+                                    <span>40FT</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="item">
+                                <img src="./assets/img/room1.jpeg">
+                                <div class="form d-flex p-5 mb-lg-0ms-auto ">
+                                    <h2>Small room</h2>
+                                    <img src="./assets/img/icon15.png" />
+                                    <h3> 1GUESTS</h3>
+                                    <img src="./assets/img/icon45.png" />
+                                    <span>15FT</span>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="tab-pane fade" id="nav-Web" role="tabpanel" aria-labelledby="nav-Web-tab" tabindex="0">...
+                </div>
+                <div class="tab-pane fade" id="nav-Dev" role="tabpanel" aria-labelledby="nav-Dev-tab" tabindex="0">...
+                </div>
+                <div class="tab-pane fade" id="nav-Design" role="tabpanel" aria-labelledby="nav-Design-tab"
+                    tabindex="0">...</div>
+            </div>
+            </div>
+        </section>
+
+        <section class="HOTELs BAYVIEW gap-4">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-6">left
+                        <h3>BEST SUMMER OFFERS</h3>
+                        <h1>Check the Promotions</h1>
+                        <p>Pellentesque maximus pharetra tristique.</p>
+                        <p> Vestibulum eget odio blandit</p>
+                        <p>finibus felis non, efficitur diam</p>
+                        <p> Sed condimentum pellentesque eros</p>
+                        <p>Etiam posuere turpis in ultricies ullamcorper.</p>
+
+                        <img src="./assets/img/man.png" />
+                        <img src="./assets/img/توقيع.png" />
+                    </div>
+                    <div class="col-md-6 d-flex mb-lg-0ms-auto">right
+                        <img src="./assets/img/tam.jpg" />
+
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+
+        <section class="services-tag text-center d-flex p-5 py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="card p-5 py-5">
+                            <h2>Reception 24h / 7 Days</h2>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec
+                            </p>
+                            <div class="img">
+                                <img src="./assets/img/img34.png" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card p-5">
+
+                            <h2>Reservation Online</h2>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec
+                            </p>
+                            <div class="img">
+                                <img src="./assets/img/img34.png " />
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+        </section>
+        </section>
+        <section class="services vh-100 py-5 d-flex align-items-center">
+
+
+            <div class="container">
+                <h2 class="text-white">OUR ROOM PRICES </h2>
+                <h1 class="text-white">The Best Prices</h1>
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="card p-5 mt-5">
+                            <h2>Single Room</h2>
+                            <span>$ 45 / night</span>
+                            <p>Proin lacinia vehicula amet
+                                Lorem ipsum dolor sit amet
+                                Morbi lacinia sagittis acum
+                                consectetur adipiscing elit</p>
+                            <button class="bg-dark">MOR INFO</button>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card p-5 mt-5">
+                            <h2>Small Suite</h2>
+                            <span>$ 55 / night</span>
+                            <p>Proin lacinia vehicula amet
+                                Lorem ipsum dolor sit amet
+                                Morbi lacinia sagittis acum
+                                consectetur adipiscing elit
+                                Proin lacinia vehicula amet</p>
+                            <button class="bg-success">MOR INFO</button>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card p-5 mt-5">
+                            <h2>Apartment</h2>
+                            <span>$ 45 / night</span>
+                            <p>Proin lacinia vehicula amet
+                                Lorem ipsum dolor sit amet
+                                Morbi lacinia sagittis acum
+                                consectetur adipiscing elit</p>
+                            <button class="bg-dark">MOR INFO</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="OTEL FACILITIESH  ">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-6 p-5 ">left
+                        <img src="./assets/img/img89.jpg" />
+
+                        <img src="./assets/img/img45.jpg" />
+
+                    </div>
+                    <div class="col-md-6 p-6 mb-lg-0ms-auto py-4">right
+                        <h3>HOTEL FACILITIES</h3>
+                        <h2>الهيكل</h2>
+                        <p>Quisque sollicitudin، nunc sit amet ullamcorper lobortis، lorem ante vehicula felis، not
+                            elementum dui magna nec leo. Quisque et sapien metus. فوسس صودالز موريس و ليغولا
+                            تينسيدونت.
+                            Sed congue enim at Tellus ullamcorper commodo quis eget dui.</p>
+                        <button class="bg-success">خدمة الغرف<span>
+                                82%</span></button>
+                        <button class="bg-success">يشمل السعر وجبة الإفطار<span>
+                                55%</span></button>
+                        <button class="bg-dark">غسيل وكي الملابس\<span 73%></span></button>
+
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+
+        <section class="icons vh-100 py-5 d-flex align-items-center gap-4">
+
+
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="card mb-2 ">
+                            <div class="icon p-5 d-flex align-items-center "> icon1</div>
+                            <h2>Smart Key</h2>
+                            <h1>Lorem ipsum dolor</h1>
+                            <img src="./assets/img/icon1.png" />
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card mt-5 p-5 ">
+                            <div class="icon d-flex align-items-center "> icon2
+                                <h2>Store Luggage</h2>
+                                <h1>Lorem ipsum dolor</h1>
+                                <img src="./assets/img/icon2.png" />
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card mt-5 p-5">
+                            <div class="icon d-flex align-items-center"> icon3
+                                <h2>Room Service</h2>
+                                <h1>Lorem ipsum dolor</h1>
+                                <img src="./assets/img/icon-3.png" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card mt-5 p-5">
+                            <div class="icon d-flex align-items-center"> icon4
+                                <h2>Disinfection</h2>
+                                <h1>Lorem ipsum dolor</h1>
+                                <img src="./assets/img/icon4.png" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="petcher vh-100 py-5 ">
+            <div class="container">
+                <div class="row">
+                    <h3 class="text-white p-5">BUS STATION NEAR</h3>
+                    <h2 class="text-white p-5">BUS STATION NEARBest City Position</h2>
+                    <p class="text-white p-5">Suspendisse commodo bibendum purus at hendrerit. Vivamus aliquam bibendum
+                        fringilla. Praesent
+                        cursus felis nunc, quis vulputate sapien posuere vitae. Aliquam erat volutpat. Cras egestas
+                        porta massa eget pulvinar. Cras non enim et dui pharetra hendrerit mattis.PAYMENT OPTIONS :</p>
+                    <div class="span d-flex align-items-center py-4 gap-4 ">
+                        <span class=" bg-white border border-white py-4 p-5">VISA</span>
+                        <span class=" bg-white border border-white py-4 p-5">Pay POL</span>
+                        <span class=" bg-white border border-white py-4 p-5">STRIPE</span>
+                    </div>
+                    <img src="./assets/img/bgroom1.png" />
+                    <span> up tup50% IN SELECTED ROOM </span>
+
+                </div>
+            </div>
+            </div>
+        </section>
+
+        <section class="HOTEL NEWS & EVENT py-5 text-center w-100 " <div class="container-fluid">
+
+            <pLorem ipsum dolor sit amet, consectetur adipisicing elit.></pLorem>
+
+            <div class="tab-content" id="nav-tabContent">
+                <div class="tab-pane fade show active" id="nav-All" role="tabpanel" aria-labelledby="nav-All-tab"
+                    tabindex="0">...</div>
+                <div class="container-fluid">
+                    <h3>HOTEL NEWS & EVENT</h3>
+                    <h2>Stay Tuned</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc orci nisl, tempus ut sem a,
+                        scelerisque sollicitudin arcu.</p>
+
+                    <div class="row g-3">
+                        <div class="col-md-4">
+                            <div class="item py-5 mt-5 ">
+                                <img src="./assets/img/chir.jpg" />
+                                <h2>March 14, 2022</h2>
+                                <p>Phasellus enim libero, blandit vel sapien vitae, condimentum ultricies magna et.
+                                    Quisque euismod orci utet.</p>
+                                <button> RED MOR</button>
+                                <div class="form p-4 ">
+
+                                    <img src="./assets/img/BLACK.jpeg" />
+                                    <a href="#">www.nicdark.com</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="item py-5 mt-5 p-5">
+                                <h2>Follow our Resort Luxury HotelsJOHN DOE</h2>
+                                <img src="./assets/img/blog-8.jpg" />
+                                <img src="./assets/img/room110.jpg" />
+
+                                <P>Phasellus enim libero, blandit vel sapien vitae, condimentum ultricies magna et.
+                                    Quisque euismod orci utet.</P>
+                                <button>RED MOR</button>
+                                <div class="form d-flex p-5 mb-lg-0ms-auto ">
+
+                                    <img src="./assets/img/icon15.png" />
+
+                                    <img src="./assets/img/icon45.png" />
+
+                                </div>
+                            </div>
+
+
+                        </div>
+                        <div class="col-md-4">
+                            <div class="item  mt-5 py-4 p-4">
+                                <img src="./assets/img/hom1 (1).jpg" />
+                                <span>March 14, 2022</span>
+                                <h1>RELAX ZONE</h1>
+
+                                <img src="./assets/img/girl.jpg" />
+                                <span>March 14, 2022</span>
+                                <h2>DAILLY WEEK</h2>
+                                <div class="form d-flex p-5 mb-lg-0ms-auto ">
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-pane fade" id="nav-Web" role="tabpanel" aria-labelledby="nav-Web-tab" tabindex="0">...
+                </div>
+                <div class="tab-pane fade" id="nav-Dev" role="tabpanel" aria-labelledby="nav-Dev-tab" tabindex="0">...
+                </div>
+                <div class="tab-pane fade" id="nav-Design" role="tabpanel" aria-labelledby="nav-Design-tab"
+                    tabindex="0">...</div>
+            </div>
+            </div>
+        </section>
+
+        </section>
+        <section class="plan vh-100 py-5 d-flex align-items-center p-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="card p-5 py-4">
+                            <h2>Envato Pty Ltd</h2>
+                            <h3>Level 7/180 Flinders St, Melbourne</h3>
+                            <span class=" bg-dark  text-white">VIC 3000، أستراليا</span>
+
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card p-5 mt-5">
+                            <img class="bg-dark" src="./assets/img/iphon.png" />
+                            <h2>Contact Us</h2>
+                            <h3>Reservation :</h3>
+                            <span>202 303 404</span>
+                            <h3>Booking :</h3>
+                            <span>+ 414 123 404</span>
+
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card p-5 mt-5 py-4">
+                            <h2> رسالة</h2>
+                            <h2>Drop a Line</h2>
+                            <h2>Drop a LineInformation :</h2>
+                            <h2>info@hotel.com</h2>
+                            <h2>Reception :</h2>
+                            <a href="#">book@hotel.com</a>
+
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card p-5 mt-5">
+
+                            <h2>Phone Support</h2>
+
+                            <span>HOURS A DAY</span>
+
+                            <span>+ 01 345 647 745</span>
+
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card p-5 mt-5  d-flex ">
+
+                            <h2>Connect With UsSOCIAL MEDIA CHANNELS</h2>
+
+                            div class="social d-flex gap-4">
+                            <div class="icon1">
+                                <i> <img width="20" height="20" src="./assets/img/facebook-svgrepo-com.svg" </i>
+                            </div>
+                            <div class="icon2 ">
+                                <i> <img width="20" height="20"
+                                        src="./assets/img/youtube-you-tube-video-svgrepo-com.svg" alt=""></i>
+                            </div>
+                            <div class="icon3 ">
+                                <i><img width="20" height="20" src="./assets/img/twitter-svgrepo-com.svg" alt=""></i>
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card p-5 mt-5">
+
+                        <h2>Newsletter</h2>
+                        <h2>SIGN UP FOR SPECIAL OFFERS</h2>
+                        <button class="bg-success"> SUBSCARIB</button>
+                         <button class="bg-success"> inseart your email</button>
+                    </div>
+                </div>
+
+            </div>
+            </div>
+            </div>
+        </section>
+
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark position-fixe">
+
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">Hom</a>
+
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#" <button class="btn btn-primary" type="button"
+                                data-bs-toggle="offcanvas" data-bs-target="#staticBackdrop"
+                                aria-controls="staticBackdrop">
+
+                                </button></a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Booking</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Contact</a>
+                        </li>
+
+                    </ul>
+
+                </div>
+            </div>
+        </nav>
+        <section class="itemes  bg-dark d-flex  position-fixe w-100 ">
+            <div class="container">
+                <div class="row">
+                    <img  src="./assets/img/partners.png"/>
+                </div>
+            </div>
+        </section>
+
+
+    </main>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
